@@ -1,0 +1,319 @@
+/* ==========================================================================
+   10 · Aplicações
+   ========================================================================== */
+
+.apl {
+  position: relative;
+}
+
+/* ---------- Cabeçalho ---------- */
+.apl__head {
+  row-gap: var(--s-6);
+  align-items: end;
+  padding-top: var(--section-pad);
+}
+
+.apl__index {
+  grid-column: 1 / span 2;
+  align-self: start;
+  padding-top: 0.6rem;
+  color: var(--fg-2);
+}
+
+.apl__title {
+  grid-column: 3 / span 7;
+}
+
+.apl__lead {
+  grid-column: 10 / -1;
+  max-width: 26ch;
+  color: var(--fg-2);
+}
+
+/* ---------- Abertura: símbolo 3D ---------- */
+.apl__hero {
+  position: relative;
+  margin-top: clamp(3rem, 6vw, 5rem);
+  padding-inline: var(--margin);
+}
+
+.apl__hero-frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  max-height: 100svh;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: var(--r-l);
+  background: var(--c-black);
+}
+
+.apl__hero-frame video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Painéis pinados ---------- */
+.apl__stage {
+  position: relative;
+  height: 100svh;
+  margin-top: var(--section-pad);
+  overflow: hidden;
+}
+
+.panels {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+}
+
+.panel {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: center;
+  gap: var(--gutter);
+  padding: clamp(5rem, 10vh, 7rem) var(--margin) clamp(2rem, 6vh, 4rem);
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.panel__text {
+  display: grid;
+  gap: var(--s-5);
+  align-self: end;
+  padding-bottom: clamp(1rem, 4vh, 3rem);
+}
+
+.panel__num {
+  font-size: 1.3rem;
+  line-height: 1;
+  color: var(--acc);
+}
+
+.panel__name {
+  font-family: var(--ff-display);
+  font-weight: 400;
+  font-size: clamp(3.6rem, 9vw, 10rem);
+  line-height: 0.84;
+  text-transform: uppercase;
+}
+
+.panel__line {
+  max-width: 28ch;
+  font-size: var(--fs-lead);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.panel__media {
+  justify-self: end;
+  width: min(100%, calc(100svh - 10rem));
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: var(--r-l);
+  background: rgb(0 0 0 / 0.2);
+}
+
+.panel__media video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.apl__ai {
+  position: absolute;
+  left: var(--margin);
+  top: clamp(4.5rem, 9vh, 6rem);
+  color: var(--c-white);
+  mix-blend-mode: difference;
+  pointer-events: none;
+}
+
+/* ---------- App ---------- */
+.app {
+  margin-top: var(--section-pad);
+  align-items: center;
+  row-gap: var(--s-7);
+}
+
+.app__text {
+  grid-column: 1 / span 4;
+  display: grid;
+  gap: var(--s-5);
+}
+
+.app__text .t-micro {
+  color: var(--fg-2);
+}
+
+.app__copy {
+  max-width: 18ch;
+}
+
+.app__phones {
+  grid-column: 5 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--gutter);
+}
+
+.phone img {
+  width: 100%;
+  height: auto;
+}
+
+.phone--b {
+  margin-top: 18%;
+}
+
+.phone--c {
+  margin-top: 6%;
+}
+
+/* ---------- Filme ---------- */
+.film {
+  padding-block: var(--section-pad);
+  overflow: clip;
+}
+
+.film__label {
+  row-gap: var(--s-2);
+  padding-bottom: var(--s-6);
+  color: var(--fg-2);
+}
+
+.film__label > span:first-child {
+  grid-column: 1 / span 6;
+}
+
+.film__hint {
+  grid-column: 7 / -1;
+  justify-self: end;
+}
+
+/* O negativo: fita preta com picotes em cima e embaixo */
+.film__strip {
+  --hole: rgb(255 255 255 / 0.85);
+  padding-block: 2.2rem;
+  background:
+    linear-gradient(90deg, var(--hole) 0 0.9rem, transparent 0) 0 0.65rem / 1.8rem 0.9rem repeat-x,
+    linear-gradient(90deg, var(--hole) 0 0.9rem, transparent 0) 0 calc(100% - 0.65rem) / 1.8rem 0.9rem repeat-x,
+    var(--c-midnight);
+}
+
+.film__track {
+  display: flex;
+  gap: 1.2rem;
+  width: max-content;
+  margin: 0;
+  padding-inline: var(--margin);
+  will-change: transform;
+}
+
+.film__frame {
+  position: relative;
+  width: clamp(16rem, 34vw, 30rem);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 0.4rem;
+}
+
+.film__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.film__frame .t-num {
+  position: absolute;
+  left: 0.8rem;
+  bottom: 0.6rem;
+  font-size: 1.2rem;
+  color: var(--c-lime);
+  mix-blend-mode: difference;
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 900px) {
+  .apl__index,
+  .apl__title,
+  .apl__lead,
+  .app__text,
+  .app__phones {
+    grid-column: 1 / -1;
+  }
+
+  .panel {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    align-items: start;
+    padding-top: clamp(5.5rem, 12vh, 7rem);
+  }
+
+  .panel__text {
+    align-self: start;
+    padding-bottom: 0;
+    gap: var(--s-3);
+  }
+
+  .panel__media {
+    justify-self: center;
+    align-self: center;
+    width: min(100%, 46svh);
+  }
+}
+
+@media (max-width: 760px) {
+  .panel__name {
+    font-size: clamp(3rem, 15vw, 4.5rem);
+  }
+
+  .panel__line {
+    font-size: 0.95rem;
+  }
+
+  .apl__ai {
+    top: auto;
+    bottom: 1rem;
+    right: 6.75rem; /* não encosta no progresso do canto (número + círculo) */
+  }
+
+  .film__hint {
+    display: none;
+  }
+
+  .film__frame {
+    width: 70vw;
+  }
+}
+
+/* ---------- Sem animação: os painéis viram uma lista ---------- */
+.apl.is-static .apl__stage {
+  height: auto;
+  overflow: visible;
+}
+
+.apl.is-static .panels {
+  position: relative;
+  display: grid;
+}
+
+.apl.is-static .panel {
+  position: relative;
+  min-height: 80svh;
+}
+
+.apl.is-static .apl__ai {
+  position: static;
+  padding: var(--s-4) var(--margin);
+  mix-blend-mode: normal;
+}
+
+.apl.is-static .film__strip {
+  overflow-x: auto;
+}

@@ -1,0 +1,28 @@
+<!-- 00 · Loader "Obturador": vídeo da câmera, clique, o ponto vira a íris que abre o site -->
+<div class="loader" data-loader role="status" aria-live="polite">
+  <span class="sr-only">Carregando a identidade visual da Blick</span>
+
+  <video class="loader__video" muted playsinline preload="auto" disablepictureinpicture
+         poster="/media/lens-intro-poster.webp" aria-hidden="true"></video>
+  <div class="loader__shade" aria-hidden="true"></div>
+
+  <!-- Colchetes do visor: fecham sobre a lente e travam no ponto -->
+  <div class="loader__frame" aria-hidden="true">
+    <i></i><i></i><i></i><i></i>
+  </div>
+
+  <div class="loader__hud t-micro" aria-hidden="true">
+    <p class="loader__rec"><span class="loader__rec-dot"></span>REC <span class="t-num" data-timecode>00:00:00</span></p>
+    <p class="loader__meta">f/1.8 <span>·</span> 1/250 <span>·</span> ISO 400</p>
+    <p class="loader__count"><span class="t-num" data-counter>000</span><span class="loader__count-label">Foco</span></p>
+    <p class="loader__sign">Blick <span class="is-muted">· identidade visual</span></p>
+  </div>
+
+  <svg class="loader__mark" viewBox="0 0 201.68 204.39" aria-hidden="true">
+    <path class="loader__body" d="M200.86,73.89l-16.77,60.86c-.86,3.16-4.94,4.01-6.98,1.44-9.34-11.76-23.76-19.31-39.95-19.31-6.42,0-12.56,1.19-18.21,3.35-3.05,1.17-6.14-1.62-5.28-4.78l8.33-29.83c1.25-4.61-2.22-9.15-6.99-9.15h0c-3.27,0-6.14,2.19-7,5.34l-19.22,69.9c-.6,1.77-1.09,3.59-1.49,5.44-.74,3.46-1.13,7.04-1.13,10.72,0,9.02,2.35,17.5,6.46,24.85q1.54,2.76,3.4,5.3c1.94,2.65.07,6.37-3.21,6.37H4c-2.63,0-4.55-2.5-3.86-5.05L53.83,2.95c.47-1.74,2.05-2.95,3.86-2.95h67.37c2.64,0,4.56,2.51,3.86,5.05l-10.89,39.98-3.8,13.95c2.57-7.94,10.08-13.71,18.81-13.91v-.04h45.77C193.88,45.03,204.82,59.35,200.86,73.89Z"/>
+    <path class="loader__dot" d="M173.68,167.87c0,20.17-16.35,36.52-36.52,36.52s-36.51-16.35-36.51-36.52c0-2.45.24-4.85.7-7.16,0,0,0-.02,0-.03.33-1.62.76-3.21,1.3-4.74h0c4.94-14.31,18.52-24.58,34.51-24.58C157.33,131.36,173.68,147.7,173.68,167.87Z"/>
+  </svg>
+
+  <div class="loader__ring" aria-hidden="true"></div>
+  <div class="loader__flash" aria-hidden="true"></div>
+</div>

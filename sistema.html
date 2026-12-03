@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blick · Sistema de design do site</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>document.documentElement.classList.add('js')</script>
+    <script type="module" src="/src/sistema/sistema.js"></script>
+  </head>
+  <body class="ds">
+    <include src="components/sprite.html"></include>
+
+    <header class="ds-head grid">
+      <svg class="ds-head__sym" viewBox="0 0 201.68 204.39" aria-hidden="true"><use href="#sym"></use></svg>
+      <h1 class="t-h1">Sistema de design<span class="is-lime">.</span></h1>
+      <p class="t-small ds-head__note">Tokens do site de identidade da Blick. Cor, tipo, espaço e motion vêm de um lugar só: <code>src/styles/tokens.css</code> e <code>src/core/motion.js</code>.</p>
+    </header>
+
+    <!-- Cor -->
+    <section class="ds-sec grid" aria-labelledby="ds-cor">
+      <p class="ds-sec__num t-micro"><span class="is-lime">A</span> Cor</p>
+      <h2 class="ds-sec__title t-h2" id="ds-cor">Paleta oficial</h2>
+      <ul class="ds-swatches">
+        <li style="--c: var(--c-black)"><b>Preto</b><span>#000000</span><em>Fundo principal</em></li>
+        <li style="--c: var(--c-midnight)"><b>Midnight Black</b><span>#1D2331</span><em>Superfícies, cartões</em></li>
+        <li style="--c: var(--c-violet)"><b>Purple Violet</b><span>#8215E0</span><em>Acento chapado</em></li>
+        <li style="--c: var(--c-purple)"><b>Medium Purple</b><span>#B366FF</span><em>Acento claro</em></li>
+        <li style="--c: var(--c-lime)" class="is-dark"><b>Chartreuse</b><span>#8FFF00</span><em>Assinatura, o ponto</em></li>
+        <li style="--c: var(--c-pale)" class="is-dark"><b>PaleGreen</b><span>#CAFF8A</span><em>Apoio, realces suaves</em></li>
+      </ul>
+      <div class="ds-ratio" aria-label="Proporção de uso proposta">
+        <span style="--w: 60; --c: var(--c-black)">Pretos 60%</span>
+        <span style="--w: 25; --c: var(--c-lime)" class="is-dark">Chartreuse 25%</span>
+        <span style="--w: 10; --c: var(--c-violet)">Roxos 10%</span>
+        <span style="--w: 5; --c: var(--c-pale)" class="is-dark">5%</span>
+      </div>
+      <ul class="ds-gradients">
+        <li><i style="background: var(--g-lime-white)"></i><span class="t-micro">Chartreuse → branco (logo)</span></li>
+        <li><i style="background: var(--g-lime-black)"></i><span class="t-micro">Chartreuse → preto (logo)</span></li>
+        <li><i style="background: var(--g-midnight-purple)"></i><span class="t-micro">Midnight → Medium Purple</span></li>
+      </ul>
+    </section>
+
+    <!-- Tipo -->
+    <section class="ds-sec grid" aria-labelledby="ds-tipo">
+      <p class="ds-sec__num t-micro"><span class="is-lime">B</span> Tipo</p>
+      <h2 class="ds-sec__title t-h2" id="ds-tipo">Escala tipográfica</h2>
+      <div class="ds-type">
+        <div><span class="t-micro is-muted">Mega · Bebas Neue</span><p class="t-mega">Blick<span class="is-lime">.</span></p></div>
+        <div><span class="t-micro is-muted">Display · Bebas Neue</span><p class="t-display">Foco</p></div>
+        <div><span class="t-micro is-muted">H1 · Bebas Neue</span><p class="t-h1">Uma marca. Todas as cenas.</p></div>
+        <div><span class="t-micro is-muted">H2 · Bebas Neue</span><p class="t-h2">Foco em quem fotografa</p></div>
+        <div><span class="t-micro is-muted">H3 · Gontserrat Bold Italic</span><p class="t-h3">Movimento a 15 graus</p></div>
+        <div><span class="t-micro is-muted">Lead · Gontserrat Medium</span><p class="t-lead">Uma plataforma que conecta fotógrafos ao público, da captura à entrega.</p></div>
+        <div><span class="t-micro is-muted">Corpo · Gontserrat Regular</span><p class="t-body">Queremos estar presentes onde existem pessoas, experiências, acontecimentos e momentos que merecem ser registrados.</p></div>
+        <div><span class="t-micro is-muted">Micro · Gontserrat SemiBold, caixa alta</span><p class="t-micro">f/1.8 · 1/250 · ISO 400 · 15°</p></div>
+      </div>
+    </section>
+
+    <!-- Motion -->
+    <section class="ds-sec grid" aria-labelledby="ds-motion">
+      <p class="ds-sec__num t-micro"><span class="is-lime">C</span> Motion</p>
+      <h2 class="ds-sec__title t-h2" id="ds-motion">Três curvas, uma câmera</h2>
+      <ul class="ds-eases" data-eases></ul>
+      <div class="ds-demo">
+        <p class="t-h1 ds-demo__text" data-demo-focus>A lente acha o foco rápido e assenta devagar</p>
+        <button class="btn" type="button" data-demo-replay data-magnetic>
+          <span class="btn__fill" aria-hidden="true"></span>
+          <span class="btn__label"><span data-text="Refazer o foco">Refazer o foco</span></span>
+          <span class="btn__icon" aria-hidden="true">→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Componentes -->
+    <section class="ds-sec grid" aria-labelledby="ds-comp">
+      <p class="ds-sec__num t-micro"><span class="is-lime">D</span> Componentes</p>
+      <h2 class="ds-sec__title t-h2" id="ds-comp">Peças do sistema</h2>
+      <div class="ds-comp">
+        <div class="ds-card">
+          <span class="t-micro is-muted">Botões</span>
+          <div class="ds-row">
+            <a class="btn btn--lime" href="#" data-magnetic>
+              <span class="btn__fill" aria-hidden="true"></span>
+              <span class="btn__label"><span data-text="Ver aplicações">Ver aplicações</span></span>
+              <span class="btn__icon" aria-hidden="true">↗</span>
+            </a>
+            <a class="btn" href="#" data-magnetic>
+              <span class="btn__fill" aria-hidden="true"></span>
+              <span class="btn__label"><span data-text="Baixar o manual">Baixar o manual</span></span>
+              <span class="btn__icon" aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+        <div class="ds-card">
+          <span class="t-micro is-muted">Diafragma (arraste a régua)</span>
+          <div class="ds-iris" data-iris></div>
+          <input class="ds-range" type="range" min="0" max="100" value="35" data-iris-range aria-label="Fechamento do diafragma" />
+        </div>
+        <div class="ds-card" data-af>
+          <span class="t-micro is-muted">Cursor-visor: passe o mouse aqui</span>
+          <p class="t-small">Os colchetes travam no elemento, como o autofoco. Clique para ver o obturador.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="cursor" aria-hidden="true">
+      <span class="cursor__corner"></span><span class="cursor__corner"></span><span class="cursor__corner"></span><span class="cursor__corner"></span>
+      <span class="cursor__label t-micro"></span>
+    </div>
+    <div class="cursor__dot" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+# dependências e build
+node_modules
+dist
+
+# Vercel e variáveis de ambiente (têm chaves)
+.vercel
+.env*
+
+# local
+.claude/settings.local.json
+scripts/*.log
+.DS_Store
+Thumbs.db

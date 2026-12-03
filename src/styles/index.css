@@ -1,0 +1,25 @@
+/* Ordem das camadas do CSS: tokens > fontes > base > tipo > componentes > seções */
+@import "./tokens.css";
+@import "./fonts.css";
+@import "./base.css";
+@import "./type.css";
+@import "./components.css";
+@import "../sections/loader/loader.css";
+@import "../sections/hero/hero.css";
+@import "../sections/proposito/proposito.css";
+@import "../sections/cenas/cenas.css";
+@import "../sections/construcao/construcao.css";
+@import "../sections/simbolo/simbolo.css";
+@import "../sections/cores/cores.css";
+@import "../sections/tipografia/tipografia.css";
+@import "../sections/apoio/apoio.css";
+@import "../sections/caras/caras.css";
+@import "../sections/aplicacoes/aplicacoes.css";
+@import "../sections/uso/uso.css";
+@import "../sections/futuro/futuro.css";
+@import "../sections/fim/fim.css";
+
+/* Conteúdo com [data-focus] espera o JS para entrar em foco */
+.js [data-focus] {
+  visibility: hidden;
+}

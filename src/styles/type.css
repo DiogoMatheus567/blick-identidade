@@ -1,0 +1,86 @@
+/* Escala tipográfica. Bebas Neue grita, Gontserrat explica. */
+
+.t-mega,
+.t-display,
+.t-h1,
+.t-h2 {
+  font-family: var(--ff-display);
+  font-weight: 400;
+  line-height: var(--lh-display);
+  letter-spacing: var(--tr-display);
+  text-transform: uppercase;
+}
+
+.t-mega { font-size: var(--fs-mega); }
+.t-display { font-size: var(--fs-display); }
+.t-h1 { font-size: var(--fs-h1); }
+.t-h2 { font-size: var(--fs-h2); line-height: 0.92; }
+
+.t-h3 {
+  font-family: var(--ff-text);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  font-style: italic;
+  line-height: var(--lh-tight);
+  letter-spacing: -0.01em;
+}
+
+.t-lead {
+  font-size: var(--fs-lead);
+  font-weight: 500;
+  line-height: 1.38;
+  letter-spacing: -0.005em;
+}
+
+.t-body {
+  font-size: var(--fs-body);
+  color: var(--fg-2);
+  max-width: 38ch;
+}
+
+.t-small {
+  font-size: var(--fs-small);
+  line-height: 1.5;
+  color: var(--fg-2);
+}
+
+/* Legenda técnica: numeração, dados de exposição, rótulos */
+.t-micro {
+  font-family: var(--ff-text);
+  font-size: var(--fs-micro);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: var(--tr-micro);
+  text-transform: uppercase;
+}
+
+/* Número em display (contadores, índices) */
+.t-num {
+  font-family: var(--ff-display);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+/* O ponto da marca: todo título forte pode terminar nele */
+.dot::after {
+  content: ".";
+  color: var(--c-lime);
+}
+
+.is-lime { color: var(--c-lime); }
+.is-muted { color: var(--fg-2); }
+
+/* Máscara das linhas que sobem (SplitText mask: 'lines'): folga em cima para
+   os acentos das maiúsculas (Ú, É, Ç) não serem cortados com line-height curto */
+.m-line-mask {
+  padding-block: 0.16em 0.04em;
+  margin-block: -0.16em -0.04em;
+}
+
+/* Destaque pontual em degradê (usar só em uma palavra por tela) */
+.t-gradient {
+  background: var(--g-lime-white);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

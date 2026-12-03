@@ -1,0 +1,330 @@
+/* ==========================================================================
+   08 · Elementos de apoio: sala Chartreuse, tinta preta, acento violeta
+   ========================================================================== */
+
+.apoio {
+  --fg: var(--c-black);
+  --fg-2: rgb(0 0 0 / 0.64);
+  --fg-3: rgb(0 0 0 / 0.42);
+  --line: rgb(0 0 0 / 0.16);
+  /* tom sobre tom: o mesmo limão, mais fechado (só preto misturado à cor da marca) */
+  --tone: color-mix(in srgb, var(--c-lime) 80%, var(--c-black));
+  position: relative;
+  padding-block: var(--section-pad);
+  color: var(--fg);
+  overflow: clip;
+}
+
+.apoio ::selection {
+  background: var(--c-black);
+  color: var(--c-lime);
+}
+
+.apoio__accent {
+  color: var(--c-violet);
+}
+
+/* ---------- Cabeçalho ---------- */
+.apoio__head {
+  row-gap: var(--s-6);
+  align-items: end;
+}
+
+.apoio__index {
+  grid-column: 1 / span 2;
+  align-self: start;
+  padding-top: 0.6rem;
+  color: var(--fg-2);
+}
+
+.apoio__title {
+  grid-column: 3 / span 6;
+}
+
+.apoio__lead {
+  grid-column: 9 / -1;
+  max-width: 30ch;
+  color: var(--fg-2);
+}
+
+/* ---------- 08.1 Diafragma ---------- */
+.dia {
+  margin-top: clamp(4rem, 9vw, 8rem);
+  align-items: center;
+  min-height: min(92svh, 60rem);
+}
+
+.dia__text {
+  grid-column: 1 / span 4;
+  display: grid;
+  gap: var(--s-6);
+  position: relative;
+  z-index: 1;
+}
+
+.dia__num {
+  color: var(--fg-2);
+}
+
+.dia__copy {
+  max-width: 18ch;
+}
+
+.dia__read {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-4);
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--line);
+  color: var(--fg-2);
+}
+
+.dia__read .t-num {
+  font-size: clamp(2.6rem, 4.6vw, 4.6rem);
+  line-height: 0.9;
+  color: var(--fg);
+  min-width: 3.6ch;
+}
+
+/* A lente sai pela borda direita, como nas pranchas */
+.dia__stage {
+  grid-column: 5 / -1;
+  position: relative;
+  aspect-ratio: 1;
+  width: 128%;
+  margin-right: -28%;
+  justify-self: end;
+}
+
+.dia__stage .iris {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  color: var(--tone);
+}
+
+.dia__stage .iris__blades {
+  fill: currentColor;
+  fill-rule: evenodd;
+}
+
+.dia__stage .iris__seams {
+  fill: none;
+  stroke: var(--c-lime);
+  stroke-width: 0.45;
+  stroke-linecap: round;
+}
+
+.dia__stage .iris__rim {
+  fill: none;
+  stroke: none;
+}
+
+/* ---------- 08.2 Eco ---------- */
+.eco {
+  margin-top: clamp(5rem, 11vw, 10rem);
+}
+
+.eco__num {
+  row-gap: var(--s-3);
+  padding-bottom: var(--s-6);
+  color: var(--fg-2);
+}
+
+.eco__num > span:first-child {
+  grid-column: 1 / span 4;
+}
+
+.eco__note {
+  grid-column: 7 / -1;
+  max-width: 34ch;
+  font-size: var(--fs-lead);
+  line-height: 1.35;
+  letter-spacing: 0;
+  text-transform: none;
+  font-weight: 500;
+  color: var(--fg);
+}
+
+.eco__stack {
+  display: grid;
+  justify-items: end;
+  padding-inline: var(--margin);
+  gap: clamp(0.2rem, 0.6vw, 0.6rem);
+}
+
+.eco__row {
+  width: min(78%, 74rem);
+  height: auto;
+  overflow: visible;
+}
+
+/* o deslocamento de cada linha segue a inclinação de 15° do logotipo */
+.eco__row:nth-child(2) { margin-right: calc(var(--slant-tan) * 8%); }
+.eco__row:nth-child(3) { margin-right: calc(var(--slant-tan) * 16%); }
+
+.eco__solid {
+  fill: var(--c-black);
+}
+
+.eco__ghost {
+  fill: none;
+  stroke: var(--c-black);
+  stroke-width: 1.6;
+  opacity: 0.32;
+}
+
+.eco__ghost:first-child {
+  opacity: 0.16;
+}
+
+/* Textura do app: a tela vertical, recortada só no fundo de etiquetas */
+.tags {
+  margin-top: clamp(4rem, 9vw, 8rem);
+  align-items: end;
+  row-gap: var(--s-6);
+}
+
+.tags__cap {
+  grid-column: 1 / span 4;
+  display: grid;
+  gap: var(--s-5);
+  padding-bottom: var(--s-4);
+}
+
+.tags__cap .t-micro {
+  color: var(--fg-2);
+}
+
+.tags__cap .t-lead {
+  max-width: 26ch;
+}
+
+.tags__frame {
+  grid-column: 5 / -1;
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--r-l);
+  overflow: hidden;
+  background: var(--c-black);
+  clip-path: inset(0 0 0 0 round var(--r-l));
+}
+
+.tags__frame picture,
+.tags__frame img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: auto;
+}
+
+.tags__frame img {
+  will-change: transform;
+}
+
+/* ---------- 08.3 Estrela ---------- */
+.star {
+  margin-top: clamp(5rem, 11vw, 10rem);
+  align-items: center;
+  row-gap: var(--s-6);
+}
+
+.star__mark {
+  grid-column: 2 / span 4;
+  position: relative;
+  aspect-ratio: 1;
+}
+
+.star__mark svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.star__glyph {
+  fill: var(--c-black);
+}
+
+.star__trail {
+  fill: none;
+  stroke: var(--c-black);
+  stroke-width: 0.5;
+  opacity: 0.4;
+}
+
+.star__text {
+  grid-column: 7 / span 5;
+  display: grid;
+  gap: var(--s-5);
+}
+
+.star__text .t-micro {
+  color: var(--fg-2);
+}
+
+.star__copy {
+  max-width: 20ch;
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 900px) {
+  .apoio__index,
+  .apoio__title,
+  .apoio__lead,
+  .dia__text,
+  .eco__num > span,
+  .eco__note,
+  .tags__cap,
+  .tags__frame,
+  .star__text {
+    grid-column: 1 / -1;
+  }
+
+  .dia {
+    min-height: 0;
+  }
+
+  .dia__stage {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    width: 118%;
+    margin-right: -30%;
+  }
+
+  .star__mark {
+    grid-column: 1 / span 6;
+  }
+
+  .tags__frame {
+    aspect-ratio: 4 / 5;
+  }
+}
+
+@media (max-width: 760px) {
+  .eco__row {
+    width: 92%;
+  }
+
+  .star__mark {
+    grid-column: 1 / span 7;
+  }
+}
+
+/* Dica do diafragma: cursor no desktop, rolagem no toque */
+.dia__hint--touch {
+  display: none;
+}
+
+@media (pointer: coarse) {
+  .dia__hint--fine {
+    display: none;
+  }
+
+  .dia__hint--touch {
+    display: inline;
+  }
+}

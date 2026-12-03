@@ -1,0 +1,82 @@
+/* ==========================================================================
+   BLICK · Design tokens
+   Cor, tipo, espaço e forma. Os tokens de motion nascem em src/core/motion.js
+   (fonte única) e são escritos aqui como variáveis CSS no boot.
+   ========================================================================== */
+
+:root {
+  /* Paleta oficial (manual da marca, prancha 3) */
+  --c-black: #000000;     /* Preto */
+  --c-midnight: #1d2331;  /* Midnight Black */
+  --c-violet: #8215e0;    /* Purple Violet */
+  --c-purple: #b366ff;    /* Medium Purple */
+  --c-lime: #8fff00;      /* Chartreuse */
+  --c-pale: #caff8a;      /* PaleGreen */
+  --c-white: #ffffff;
+
+  /* Papéis de cor (sempre derivados da paleta) */
+  --bg: var(--c-black);
+  --fg: var(--c-white);
+  --fg-2: rgb(255 255 255 / 0.64);
+  --fg-3: rgb(255 255 255 / 0.4);
+  --line: rgb(255 255 255 / 0.14);
+  --accent: var(--c-lime);
+
+  /* Degradês oficiais do logotipo (parada branca/preta em 71%, como nos SVGs) */
+  --g-lime-white: linear-gradient(90deg, var(--c-lime) 0%, var(--c-white) 71%);
+  --g-lime-black: linear-gradient(90deg, var(--c-lime) 0%, var(--c-black) 71%);
+  --g-midnight-purple: linear-gradient(90deg, var(--c-midnight) 0%, var(--c-purple) 100%);
+
+  /* Tipografia: Bebas Neue (display) + Gontserrat (texto) */
+  --ff-display: "Bebas Neue", "Arial Narrow", Impact, sans-serif;
+  --ff-text: "Gontserrat", "Montserrat", "Segoe UI", system-ui, sans-serif;
+
+  --fs-mega: clamp(5.5rem, 24vw, 30rem);
+  --fs-display: clamp(4rem, 13vw, 14rem);
+  --fs-h1: clamp(3rem, 8vw, 8.5rem);
+  --fs-h2: clamp(2.25rem, 5vw, 5.25rem);
+  --fs-h3: clamp(1.6rem, 2.6vw, 2.6rem);
+  --fs-lead: clamp(1.125rem, 1.45vw, 1.5rem);
+  --fs-body: clamp(0.95rem, 0.9rem + 0.2vw, 1.0625rem);
+  --fs-small: 0.8125rem;
+  --fs-micro: 0.6875rem;
+
+  --lh-display: 0.86;
+  --lh-tight: 1.06;
+  --lh-text: 1.55;
+  --tr-display: 0.01em;
+  --tr-micro: 0.16em;
+
+  /* Espaço (base 4 px) */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4rem;
+  --s-9: 6rem;
+  --s-10: 9rem;
+
+  /* Grid editorial de 12 colunas */
+  --cols: 12;
+  --margin: clamp(1rem, 3.6vw, 3.5rem);
+  --gutter: clamp(0.75rem, 1.6vw, 1.5rem);
+  --section-pad: clamp(6rem, 14vw, 13rem);
+
+  /* Forma */
+  --r-s: 6px;
+  --r-m: 14px;
+  --r-l: 28px;
+  --r-pill: 999px;
+  --slant: 15deg;      /* inclinação do logotipo, medida no SVG (57 / 210) */
+  --slant-tan: 0.268;  /* tan(15°): para cortes diagonais em clip-path */
+
+  /* Camadas */
+  --z-content: 1;
+  --z-chrome: 50;
+  --z-grain: 80;
+  --z-cursor: 90;
+  --z-loader: 100;
+}

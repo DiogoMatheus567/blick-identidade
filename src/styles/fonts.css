@@ -1,0 +1,26 @@
+/* Fontes da marca, subconjunto latino em WOFF2 (scripts/build-fonts.py).
+   swap + preload no <head>; o loader cobre a tela até document.fonts.ready. */
+
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("/fonts/BebasNeue-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Gontserrat: os 9 pesos (o specimen usa a régua inteira) + itálicos */
+@font-face { font-family: "Gontserrat"; src: url("/fonts/Gontserrat-Thin.woff2") format("woff2"); font-weight: 100; font-style: normal; font-display: swap; }
+@font-face { font-family: "Gontserrat"; src: url("/fonts/Gontserrat-ExtraLight.woff2") format("woff2"); font-weight: 200; font-style: normal; font-display: swap; }
+@font-face { font-family: "Gontserrat"; src: url("/fonts/Gontserrat-Light.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "Gontserrat"; src: url("/fonts/Gontserrat-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Gontserrat"; src: url("/fonts/Gontserrat-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Gontserrat"; src: url("/fonts/Gontserrat-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Gontserrat"; src: url("/fonts/Gontserrat-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Gontserrat"; src: url("/fonts/Gontserrat-ExtraBold.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: swap; }
+@font-face { font-family: "Gontserrat"; src: url("/fonts/Gontserrat-Black.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Gontserrat"; src: url("/fonts/Gontserrat-LightItalic.woff2") format("woff2"); font-weight: 300; font-style: italic; font-display: swap; }
+@font-face { font-family: "Gontserrat"; src: url("/fonts/Gontserrat-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Gontserrat"; src: url("/fonts/Gontserrat-MediumItalic.woff2") format("woff2"); font-weight: 500; font-style: italic; font-display: swap; }
+@font-face { font-family: "Gontserrat"; src: url("/fonts/Gontserrat-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Gontserrat"; src: url("/fonts/Gontserrat-BlackItalic.woff2") format("woff2"); font-weight: 900; font-style: italic; font-display: swap; }

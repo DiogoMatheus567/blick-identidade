@@ -1,0 +1,334 @@
+/* ==========================================================================
+   12 · Futuro: linha do tempo pinada e a comunidade
+   ========================================================================== */
+
+.fut {
+  position: relative;
+}
+
+/* ---------- Cabeçalho ---------- */
+.fut__head {
+  row-gap: var(--s-6);
+  align-items: end;
+  padding-block: var(--section-pad) clamp(2rem, 4vw, 3.5rem);
+}
+
+.fut__index {
+  grid-column: 1 / span 2;
+  align-self: start;
+  padding-top: 0.6rem;
+  color: var(--fg-2);
+}
+
+.fut__title {
+  grid-column: 3 / span 7;
+}
+
+.fut__lead {
+  grid-column: 10 / -1;
+  max-width: 26ch;
+  color: var(--fg-2);
+}
+
+/* ---------- Linha do tempo ---------- */
+.fut__stage {
+  position: relative;
+  height: 100svh;
+}
+
+.tl {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: auto 1fr auto auto;
+  gap: clamp(1.5rem, 4vh, 3rem);
+  padding: clamp(5rem, 12vh, 8rem) var(--margin) clamp(1.5rem, 5vh, 3rem);
+}
+
+.tl__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--s-6);
+}
+
+.tl__mode {
+  overflow: hidden;
+  height: 1.1em;
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.1;
+}
+
+.tl__mode-in {
+  display: grid;
+}
+
+.tl__mode-in b:last-child {
+  color: var(--c-lime);
+}
+
+.tl__clock {
+  font-size: clamp(4rem, 13vw, 13rem);
+  line-height: 0.8;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Eixo de 12 horas (16h às 04h) */
+.tl__axis {
+  position: relative;
+  align-self: center;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.tl__lane {
+  position: relative;
+  height: clamp(3.4rem, 9vh, 5.2rem);
+  margin: 0;
+}
+
+/* o evento vai das 18h às 23h */
+.tl__event {
+  position: absolute;
+  left: calc(100% * 2 / 12);
+  width: calc(100% * 5 / 12);
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  padding-inline: 1.1rem;
+  border: 1.5px solid var(--c-lime);
+  border-radius: var(--r-m);
+  background: rgb(143 255 0 / 0.08);
+  color: var(--c-lime);
+  font-family: var(--ff-display);
+  font-size: clamp(1.4rem, 2.6vw, 2.6rem);
+  transform-origin: 0 50%;
+}
+
+/* cada tarefa dura 1h15 no esquema: 1,25 de 12 horas */
+.tl__task {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(100% * (7 + var(--i) * 1.25) / 12);
+  width: calc(100% * 1.25 / 12 - 0.3rem);
+  display: flex;
+  align-items: center;
+  padding-inline: 0.7rem;
+  border-radius: var(--r-m);
+  background: var(--c-violet);
+  color: var(--c-white);
+  overflow: hidden;
+  transform-origin: 0 50%;
+}
+
+.tl__word {
+  display: grid;
+  height: 1.2em;
+  overflow: hidden;
+  font-size: clamp(0.7rem, 1.05vw, 1rem);
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.tl__word b {
+  display: block;
+}
+
+.tl__hours {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.4rem 0 0;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--line);
+  color: var(--fg-2);
+}
+
+.tl__hours li {
+  width: 0;
+  display: flex;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.tl__hours li:first-child { justify-content: flex-start; }
+.tl__hours li:last-child { justify-content: flex-end; }
+
+/* agulha: a hora corrente */
+.tl__head {
+  position: absolute;
+  left: 0;
+  top: -1.2rem;
+  bottom: -0.2rem;
+  width: 2px;
+  background: var(--c-white);
+  pointer-events: none;
+}
+
+.tl__head::after {
+  content: "";
+  position: absolute;
+  left: -0.35rem;
+  top: -0.35rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: var(--c-white);
+}
+
+.tl__caps {
+  position: relative;
+  min-height: 4.6em;
+  font-size: var(--fs-lead);
+  line-height: 1.35;
+}
+
+.tl__cap {
+  position: absolute;
+  left: 0;
+  top: 0;
+  max-width: 40ch;
+}
+
+.tl__note {
+  color: var(--fg-3);
+}
+
+/* ---------- Comunidade ---------- */
+.comm {
+  position: relative;
+  height: 100svh;
+  overflow: hidden;
+}
+
+.comm__photos {
+  position: absolute;
+  inset: 0;
+}
+
+.ph {
+  position: absolute;
+  left: calc(50% + var(--x) * 1%);
+  top: calc(50% + var(--y) * 1%);
+  width: calc(var(--w) * 1vw);
+  margin: 0;
+  border-radius: var(--r-m);
+  overflow: hidden;
+  will-change: transform;
+}
+
+.ph img {
+  width: 100%;
+  height: auto;
+}
+
+.comm__l1,
+.comm__l2 {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(100% - var(--margin) * 2, 52rem);
+  margin: 0;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.comm__l1 {
+  font-family: var(--ff-display);
+  font-size: clamp(3rem, 7.4vw, 8rem);
+  line-height: 0.88;
+  text-transform: uppercase;
+}
+
+.comm__l2 {
+  font-size: clamp(1.6rem, 3.2vw, 3.2rem);
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.12;
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 900px) {
+  .fut__index,
+  .fut__title,
+  .fut__lead {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 760px) {
+  .tl__hours li:nth-child(even) {
+    visibility: hidden;
+  }
+
+  /* no celular as tarefas viram só blocos de cor; a legenda diz quais são */
+  .tl__word {
+    display: none;
+  }
+
+  .tl__top {
+    gap: 1rem;
+  }
+
+  .tl__mode {
+    font-size: 1.35rem;
+    white-space: nowrap;
+  }
+
+  .tl__clock {
+    font-size: 3.8rem;
+  }
+
+  .ph {
+    width: calc(var(--w) * 2.1vw);
+  }
+}
+
+/* ---------- Sem animação ---------- */
+.fut.is-static .fut__stage,
+.fut.is-static .comm {
+  height: auto;
+}
+
+.fut.is-static .tl {
+  position: relative;
+}
+
+.fut.is-static .tl__cap {
+  position: static;
+  margin-bottom: var(--s-4);
+}
+
+.fut.is-static .tl__caps {
+  min-height: 0;
+}
+
+.fut.is-static .comm {
+  display: grid;
+  gap: var(--s-6);
+  padding: var(--section-pad) var(--margin);
+}
+
+.fut.is-static .comm__photos {
+  position: static;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: var(--gutter);
+}
+
+.fut.is-static .ph {
+  position: static;
+  width: auto;
+}
+
+.fut.is-static .comm__l1,
+.fut.is-static .comm__l2 {
+  position: static;
+  width: auto;
+  margin-inline: auto;
+}

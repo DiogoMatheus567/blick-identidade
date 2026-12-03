@@ -1,0 +1,197 @@
+/* ==========================================================================
+   02 · Propósito
+   ========================================================================== */
+
+.proposito {
+  position: relative; /* transparente: o fundo é o tom da página (core/tone.js) */
+}
+
+/* ---------- Beat 1: manifesto pinado ---------- */
+.proposito__stage {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  padding-block: clamp(5rem, 9vw, 8rem) clamp(2rem, 4vw, 3.5rem);
+}
+
+.proposito__grid {
+  width: 100%;
+  row-gap: var(--s-7);
+  align-items: end;
+}
+
+.proposito__index {
+  grid-column: 1 / span 2;
+  align-self: start;
+  padding-top: 0.6rem;
+  color: var(--fg-2);
+}
+
+.proposito__title {
+  grid-column: 3 / -1;
+  max-width: 16ch;
+}
+
+.proposito__line {
+  display: block;
+}
+
+.proposito__line + .proposito__line {
+  margin-top: 0.12em;
+}
+
+/* Marca-texto limão, inclinado a 15° como o logotipo. --hl vai de 0 a 1. */
+.hl {
+  --hl: 0;
+  position: relative;
+  z-index: 0;
+  background: none;
+  color: inherit;
+  white-space: nowrap;
+}
+
+.hl::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0.02em -0.14em 0.06em -0.1em;
+  background: var(--c-lime);
+  transform: skewX(calc(var(--slant) * -1)) scaleX(var(--hl));
+  transform-origin: 0 50%;
+}
+
+.proposito__note {
+  grid-column: 3 / span 5;
+  max-width: 34ch;
+  color: var(--fg-2);
+}
+
+/* Régua de distância de foco, como a gravada no anel da lente */
+.fscale {
+  grid-column: 9 / -1;
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  justify-self: end;
+  color: var(--fg-2);
+}
+
+.fscale__window {
+  position: relative;
+  width: clamp(11rem, 18vw, 17rem);
+  height: 2.4rem;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent);
+}
+
+.fscale__track {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flex;
+  height: 100%;
+  padding-top: 0.3rem;
+  /* traços menores entre os números */
+  background:
+    repeating-linear-gradient(90deg, currentColor 0 1px, transparent 1px 0.9rem) 0 100% / 100% 0.45rem no-repeat;
+  opacity: 0.85;
+  will-change: transform;
+}
+
+.fscale__track span {
+  flex: 0 0 3.6rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.fscale__inf {
+  font-size: 1.3em;
+  line-height: 0.9;
+}
+
+.fscale__index {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 2px;
+  height: 1.05rem;
+  margin-left: -1px;
+  background: var(--c-lime);
+}
+
+.fscale__unit {
+  color: var(--fg-3);
+}
+
+/* ---------- Beat 2: pilares em escada a 15° ---------- */
+.pilares {
+  row-gap: var(--s-7);
+  align-items: end;
+  padding-block: clamp(4rem, 9vw, 9rem) var(--section-pad);
+}
+
+.pilares__label {
+  grid-column: 1 / span 2;
+  align-self: start;
+  padding-top: 0.6rem;
+  font-weight: 600;
+  color: var(--fg-2);
+}
+
+.pilares__label span {
+  margin-right: 0.5em;
+}
+
+/* Cada linha recua tan(15°) x altura da linha em relação à de baixo:
+   as bordas esquerdas formam a mesma diagonal do logotipo. */
+.pilares__list {
+  grid-column: 3 / span 7;
+  line-height: 0.9;
+}
+
+.pilares__list li {
+  display: block;
+  width: fit-content;
+  margin-left: calc((var(--n) - 1 - var(--i)) * 0.9em * var(--slant-tan));
+  transition: color 0.5s var(--ease-focus), transform 0.6s var(--ease-focus);
+}
+
+@media (hover: hover) {
+  .pilares__list li:hover {
+    color: var(--c-lime);
+    transform: translateX(0.12em);
+  }
+}
+
+.pilares__note {
+  grid-column: 10 / -1;
+  max-width: 22ch;
+  color: var(--fg-2);
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 900px) {
+  .proposito__index,
+  .proposito__title,
+  .proposito__note,
+  .fscale,
+  .pilares__label,
+  .pilares__list,
+  .pilares__note {
+    grid-column: 1 / -1;
+  }
+
+  .proposito__grid {
+    row-gap: var(--s-6);
+  }
+
+  .fscale {
+    justify-self: start;
+  }
+
+  .pilares__note {
+    max-width: 30ch;
+  }
+}

@@ -1,0 +1,506 @@
+{
+ "prancheta-1": {
+  "w": 2160,
+  "h": 2160,
+  "alpha": false,
+  "src": "..\\ASSETS\\5 - MOCKUPS\\Prancheta 1.png",
+  "sizes": [
+   800,
+   1600,
+   2160
+  ]
+ },
+ "prancheta-11": {
+  "w": 2160,
+  "h": 2161,
+  "alpha": true,
+  "src": "..\\ASSETS\\5 - MOCKUPS\\Prancheta 11.png",
+  "sizes": [
+   800,
+   1600,
+   2160
+  ]
+ },
+ "prancheta-15": {
+  "w": 2160,
+  "h": 2161,
+  "alpha": true,
+  "src": "..\\ASSETS\\5 - MOCKUPS\\Prancheta 15.png",
+  "sizes": [
+   800,
+   1600,
+   2160
+  ]
+ },
+ "prancheta-16": {
+  "w": 2160,
+  "h": 2161,
+  "alpha": true,
+  "src": "..\\ASSETS\\5 - MOCKUPS\\Prancheta 16.png",
+  "sizes": [
+   800,
+   1600,
+   2160
+  ]
+ },
+ "prancheta-17": {
+  "w": 2160,
+  "h": 2161,
+  "alpha": true,
+  "src": "..\\ASSETS\\5 - MOCKUPS\\Prancheta 17.png",
+  "sizes": [
+   800,
+   1600,
+   2160
+  ]
+ },
+ "prancheta-18": {
+  "w": 2160,
+  "h": 2161,
+  "alpha": true,
+  "src": "..\\ASSETS\\5 - MOCKUPS\\Prancheta 18.png",
+  "sizes": [
+   800,
+   1600,
+   2160
+  ]
+ },
+ "prancheta-4": {
+  "w": 2160,
+  "h": 2160,
+  "alpha": true,
+  "src": "..\\ASSETS\\5 - MOCKUPS\\Prancheta 4.png",
+  "sizes": [
+   800,
+   1600,
+   2160
+  ]
+ },
+ "prancheta-8": {
+  "w": 2160,
+  "h": 2161,
+  "alpha": true,
+  "src": "..\\ASSETS\\5 - MOCKUPS\\Prancheta 8.png",
+  "sizes": [
+   800,
+   1600,
+   2160
+  ]
+ },
+ "prancheta-9": {
+  "w": 2160,
+  "h": 2161,
+  "alpha": true,
+  "src": "..\\ASSETS\\5 - MOCKUPS\\Prancheta 9.png",
+  "sizes": [
+   800,
+   1600,
+   2160
+  ]
+ },
+ "prancheta-3": {
+  "w": 2160,
+  "h": 2160,
+  "alpha": false,
+  "src": "..\\ASSETS\\2 - PALETA DE CORES\\Prancheta 3.png",
+  "sizes": [
+   800,
+   1600,
+   2160
+  ]
+ },
+ "camada-0": {
+  "w": 5333,
+  "h": 8000,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\Camada 0.png",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "camera-com-logo": {
+  "w": 760,
+  "h": 1400,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\CAmera com logo.png",
+  "sizes": [
+   760
+  ]
+ },
+ "cosmos-1261602951": {
+  "w": 3024,
+  "h": 4032,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\cosmos_1261602951.webp",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "cosmos-2114680301": {
+  "w": 1080,
+  "h": 1350,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\cosmos_2114680301.webp",
+  "sizes": [
+   800,
+   1080
+  ]
+ },
+ "cosmos-264781751": {
+  "w": 800,
+  "h": 1200,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\cosmos_264781751.webp",
+  "sizes": [
+   800
+  ]
+ },
+ "cosmos-59651590": {
+  "w": 1200,
+  "h": 800,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\cosmos_59651590.webp",
+  "sizes": [
+   800,
+   1200
+  ]
+ },
+ "cosmos-91252315": {
+  "w": 380,
+  "h": 700,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\cosmos_91252315.webp",
+  "sizes": [
+   380
+  ]
+ },
+ "firefly-upscaler-2-escala-2x": {
+  "w": 760,
+  "h": 1400,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\Firefly Upscaler 2, escala 2x.png",
+  "sizes": [
+   760
+  ]
+ },
+ "front-view-photographer-with-camera": {
+  "w": 5333,
+  "h": 8000,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\front-view-photographer-with-camera.jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "hand-holding-photo-camera-1": {
+  "w": 4016,
+  "h": 6016,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\hand-holding-photo-camera (1).jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "hand-holding-photo-camera-2": {
+  "w": 8000,
+  "h": 5333,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\hand-holding-photo-camera (2).jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "hand-holding-photo-camera-3": {
+  "w": 8000,
+  "h": 5333,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\hand-holding-photo-camera (3).jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "hand-holding-photo-camera": {
+  "w": 4016,
+  "h": 6016,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\hand-holding-photo-camera.jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "high-angle-hands-holding-photo-camera": {
+  "w": 8000,
+  "h": 5333,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\high-angle-hands-holding-photo-camera.jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "high-angle-photo-camera-indoors-still-life-1": {
+  "w": 8000,
+  "h": 5333,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\high-angle-photo-camera-indoors-still-life (1).jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "high-angle-photo-camera-indoors-still-life-2": {
+  "w": 8000,
+  "h": 5333,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\high-angle-photo-camera-indoors-still-life (2).jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "high-angle-photo-camera-indoors-still-life": {
+  "w": 5333,
+  "h": 8000,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\high-angle-photo-camera-indoors-still-life.jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "magnific-glowing-neon-edges-s7vpyvhl8e": {
+  "w": 3040,
+  "h": 5376,
+  "alpha": true,
+  "src": "..\\ASSETS\\4 - FUNDOS\\magnific_glowing-neon-edges_s7vpyVHl8e.png",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "man-filming-with-professional-camera-1": {
+  "w": 8000,
+  "h": 5333,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\man-filming-with-professional-camera (1).jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "man-filming-with-professional-camera-new-movie": {
+  "w": 5333,
+  "h": 8000,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\man-filming-with-professional-camera-new-movie.jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "man-filming-with-professional-camera": {
+  "w": 8000,
+  "h": 5333,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\man-filming-with-professional-camera.jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "man-hobby-capture-with-camera-photography-thaila": {
+  "w": 2499,
+  "h": 3745,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\man-hobby-capture-with-camera-photography-thailand-portfolio-project-magazine-travel-trip-explore-with-adventure-as-photographer-tourist-holiday-vacation-nature.jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "man-holds-camera-silhouette-videomaker": {
+  "w": 3963,
+  "h": 5147,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\man-holds-camera-silhouette-videomaker.jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "medium-shot-photographer-with-camera-1": {
+  "w": 4016,
+  "h": 6016,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\medium-shot-photographer-with-camera (1).jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "medium-shot-photographer-with-camera-2": {
+  "w": 6016,
+  "h": 4016,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\medium-shot-photographer-with-camera (2).jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "medium-shot-photographer-with-camera": {
+  "w": 4016,
+  "h": 6016,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\medium-shot-photographer-with-camera.jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "photo-camera-still-life": {
+  "w": 6016,
+  "h": 4016,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\photo-camera-still-life.jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "top-view-photo-camera-indoors-still-life-1": {
+  "w": 7139,
+  "h": 4016,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\top-view-photo-camera-indoors-still-life (1).jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "top-view-photo-camera-indoors-still-life-2": {
+  "w": 5922,
+  "h": 3953,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\top-view-photo-camera-indoors-still-life (2).jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "top-view-photo-camera-indoors-still-life-3": {
+  "w": 5326,
+  "h": 3555,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\top-view-photo-camera-indoors-still-life (3).jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "top-view-photo-camera-indoors-still-life": {
+  "w": 6016,
+  "h": 4016,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\top-view-photo-camera-indoors-still-life.jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "young-woman-with-professional-camera-takes-photo": {
+  "w": 3648,
+  "h": 5472,
+  "alpha": false,
+  "src": "..\\ASSETS\\4 - FUNDOS\\young-woman-with-professional-camera-takes-photo-nature.jpg",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "12-1-2026-18-23-16-contentcore-xyz": {
+  "w": 1440,
+  "h": 2560,
+  "alpha": true,
+  "src": "..\\12_1_2026_18_23_16_contentcore.xyz.png",
+  "sizes": [
+   800,
+   1440
+  ]
+ },
+ "12-1-2026-18-2-15-contentcore-xyz": {
+  "w": 1440,
+  "h": 2560,
+  "alpha": true,
+  "src": "..\\12_1_2026_18_2_15_contentcore.xyz.png",
+  "sizes": [
+   800,
+   1440
+  ]
+ },
+ "12-1-2026-18-4-21-contentcore-xyz": {
+  "w": 1440,
+  "h": 2560,
+  "alpha": true,
+  "src": "..\\12_1_2026_18_4_21_contentcore.xyz.png",
+  "sizes": [
+   800,
+   1440
+  ]
+ },
+ "explorar-blick": {
+  "w": 2641,
+  "h": 5737,
+  "alpha": true,
+  "src": "..\\Explorar blick.png",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ },
+ "login-app-blick": {
+  "w": 2641,
+  "h": 5737,
+  "alpha": true,
+  "src": "..\\login app blick.png",
+  "sizes": [
+   800,
+   1600,
+   2400
+  ]
+ }
+}

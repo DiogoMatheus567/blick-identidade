@@ -1,0 +1,78 @@
+<!--
+  07 · Tipografia (prancha 6)
+  07.1 Bebas Neue monumental: as letras entram uma a uma, de dentro de uma fenda.
+  07.2 Régua de pesos da Gontserrat: o scroll passa pelos nove pesos e o visitante
+       pode arrastar. Os quatro estilos do manual levam o ponto limão.
+  07.3 Hierarquia montada como página: guias primeiro, depois cada nível no lugar.
+-->
+<section class="tipo" id="tipografia" data-section="07" data-title="Tipografia" data-tone="#1d2331" aria-labelledby="tipo-title">
+  <div class="tipo__head grid">
+    <p class="tipo__index t-micro"><span class="is-lime">07</span> Tipografia</p>
+    <h2 class="tipo__title t-h1" id="tipo-title">Uma grita. A outra <span class="nw">explica<span class="is-lime">.</span></span></h2>
+    <p class="tipo__lead t-lead" data-focus="lines" data-focus-delay="0.2">Bebas Neue nos títulos, sempre em caixa alta. Gontserrat em todo o resto.</p>
+  </div>
+
+  <!-- 07.1 -->
+  <div class="bebas">
+    <p class="bebas__meta grid t-micro">
+      <span class="bebas__m1"><span class="is-lime">07.1</span> Display</span>
+      <span class="bebas__m2">Bebas Neue · 1 estilo · Regular</span>
+      <span class="bebas__m3">Títulos e números</span>
+    </p>
+    <p class="bebas__word" aria-label="Bebas Neue"><span aria-hidden="true">Bebas Neue<span class="is-lime">.</span></span></p>
+    <div class="bebas__set grid" aria-hidden="true">
+      <span data-focus="chars" data-focus-from="random">ABCDEFGHIJKLM</span>
+      <span data-focus="chars" data-focus-from="random" data-focus-delay="0.1">NOPQRSTUVWXYZ</span>
+      <span data-focus="chars" data-focus-from="random" data-focus-delay="0.2">0123456789 !?&amp;</span>
+    </div>
+  </div>
+
+  <!-- 07.2 -->
+  <div class="gont grid">
+    <p class="gont__label t-micro"><span class="is-lime">07.2</span> Texto</p>
+    <p class="gont__word" aria-hidden="true">Gontserrat<span class="is-lime">.</span></p>
+
+    <div class="gont__ctrl">
+      <p class="gont__readout" aria-hidden="true"><span class="gont__name">Regular</span> <span class="gont__val t-num">400</span></p>
+      <div class="ruler">
+        <ol class="ruler__ticks" aria-hidden="true">
+          <li><i></i><span class="t-num">100</span></li>
+          <li><i></i><span class="t-num">200</span></li>
+          <li><i></i><span class="t-num">300</span></li>
+          <li class="is-manual"><i></i><span class="t-num">400</span></li>
+          <li><i></i><span class="t-num">500</span></li>
+          <li><i></i><span class="t-num">600</span></li>
+          <li class="is-manual"><i></i><span class="t-num">700</span></li>
+          <li><i></i><span class="t-num">800</span></li>
+          <li><i></i><span class="t-num">900</span></li>
+        </ol>
+        <span class="ruler__thumb" aria-hidden="true"></span>
+        <input class="ruler__input" type="range" min="0" max="8" step="1" value="3" aria-label="Peso da Gontserrat" aria-valuetext="Regular, 400" data-cursor="Arraste" />
+      </div>
+      <button class="gont__italic" type="button" aria-pressed="false"><span class="gont__box" aria-hidden="true"></span>Itálico</button>
+    </div>
+
+    <p class="gont__note t-small">A família tem nove pesos. A marca fala em quatro: Regular, Itálico, Bold e Bold Itálico. Os pesos da marca levam o ponto.</p>
+  </div>
+
+  <!-- 07.3 -->
+  <div class="hier grid">
+    <div class="hier__side">
+      <p class="hier__label t-micro"><span class="is-lime">07.3</span> Hierarquia</p>
+      <ol class="hier__notes">
+        <li data-n="1"><span class="t-num">01</span><b>Título</b><span>Bebas Neue, caixa alta</span></li>
+        <li data-n="2"><span class="t-num">02</span><b>Apoio</b><span>Gontserrat Bold Itálico</span></li>
+        <li data-n="3"><span class="t-num">03</span><b>Texto</b><span>Gontserrat Regular</span></li>
+        <li data-n="4"><span class="t-num">04</span><b>Legenda</b><span>Gontserrat Bold, caixa alta</span></li>
+      </ol>
+    </div>
+
+    <article class="page" aria-label="Exemplo de hierarquia com texto do briefing">
+      <div class="page__guides" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="page__cap" data-n="4"><span class="page__tag t-num" aria-hidden="true">04</span>Briefing · 01 · Nicho</p>
+      <h3 class="page__h" data-n="1"><span class="page__tag t-num" aria-hidden="true">01</span>Nosso negócio é a fotografia<span class="is-lime">.</span></h3>
+      <p class="page__sub" data-n="2"><span class="page__tag t-num" aria-hidden="true">02</span>Nosso propósito é potencializar quem vive dela.</p>
+      <p class="page__body" data-n="3"><span class="page__tag t-num" aria-hidden="true">03</span>A Blick conecta fotógrafos ao público e facilita a venda das imagens, da captura até a entrega ao consumidor final.</p>
+    </article>
+  </div>
+</section>

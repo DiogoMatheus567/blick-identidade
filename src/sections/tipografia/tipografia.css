@@ -1,0 +1,487 @@
+/* ==========================================================================
+   07 · Tipografia
+   ========================================================================== */
+
+.tipo {
+  position: relative;
+  padding-block: var(--section-pad);
+  overflow: clip;
+}
+
+/* ---------- Cabeçalho ---------- */
+.tipo__head {
+  row-gap: var(--s-6);
+  align-items: end;
+}
+
+.tipo__index {
+  grid-column: 1 / span 2;
+  align-self: start;
+  padding-top: 0.6rem;
+  color: var(--fg-2);
+}
+
+.tipo__title {
+  grid-column: 3 / span 6;
+}
+
+.tipo__lead {
+  grid-column: 9 / -1;
+  max-width: 28ch;
+  color: var(--fg-2);
+}
+
+/* ---------- 07.1 Bebas Neue ---------- */
+.bebas {
+  margin-top: clamp(5rem, 11vw, 10rem);
+}
+
+.bebas__meta {
+  row-gap: var(--s-2);
+  padding-bottom: var(--s-4);
+  color: var(--fg-2);
+}
+
+.bebas__m1 { grid-column: 1 / span 3; }
+.bebas__m2 { grid-column: 5 / span 4; }
+.bebas__m3 { grid-column: 10 / -1; justify-self: end; }
+
+.bebas__word {
+  padding-inline: calc(var(--margin) * 0.6);
+  font-family: var(--ff-display);
+  font-size: 26vw;
+  line-height: 0.8;
+  letter-spacing: -0.005em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border-block: 1px solid var(--line);
+  padding-block: 0.06em 0;
+}
+
+/* Cada letra sai de uma fenda (máscara por caractere) */
+.bebas__word .b-char {
+  display: inline-block;
+}
+
+.bebas__word .b-char-mask {
+  display: inline-block;
+  overflow: clip;
+  vertical-align: top;
+}
+
+.bebas__set {
+  row-gap: var(--s-2);
+  padding-top: var(--s-5);
+  font-family: var(--ff-display);
+  font-size: clamp(1.6rem, 3.4vw, 3.4rem);
+  line-height: 1;
+  letter-spacing: 0.06em;
+  color: var(--fg-2);
+}
+
+.bebas__set > span:nth-child(1) { grid-column: 1 / span 5; }
+.bebas__set > span:nth-child(2) { grid-column: 6 / span 4; }
+.bebas__set > span:nth-child(3) { grid-column: 10 / -1; justify-self: end; color: var(--c-lime); }
+
+/* ---------- 07.2 Gontserrat ---------- */
+.gont {
+  row-gap: var(--s-6);
+  margin-top: clamp(6rem, 13vw, 12rem);
+  align-items: end;
+}
+
+.gont__label {
+  grid-column: 1 / -1;
+  color: var(--fg-2);
+}
+
+.gont__word {
+  grid-column: 1 / -1;
+  font-family: var(--ff-text);
+  font-size: clamp(4rem, 15vw, 16rem);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+  transition: font-weight 0s;
+}
+
+.gont__ctrl {
+  grid-column: 1 / span 8;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: end;
+  gap: clamp(1rem, 3vw, 3rem);
+}
+
+.gont__readout {
+  display: grid;
+  min-width: 8.5rem;
+}
+
+.gont__name {
+  font-weight: 700;
+  font-size: var(--fs-lead);
+  line-height: 1.2;
+}
+
+.gont__val {
+  font-size: clamp(2.4rem, 4vw, 3.6rem);
+  line-height: 0.9;
+  color: var(--c-lime);
+}
+
+/* Régua: lembra o anel de abertura de uma lente */
+.ruler {
+  position: relative;
+  height: 4.4rem;
+}
+
+.ruler__ticks {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+
+.ruler__ticks li {
+  position: relative;
+  width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 0.55rem;
+}
+
+.ruler__ticks i {
+  position: absolute;
+  bottom: 0;
+  width: 1px;
+  height: 0.55rem;
+  background: var(--fg-3);
+}
+
+.ruler__ticks span {
+  font-size: 0.95rem;
+  color: var(--fg-3);
+  transition: color 0.3s;
+}
+
+.ruler__ticks li.is-on span {
+  color: var(--fg);
+}
+
+/* Os pesos do manual levam o ponto */
+.ruler__ticks li.is-manual::before {
+  content: "";
+  position: absolute;
+  top: 0.35rem;
+  width: 0.42rem;
+  height: 0.42rem;
+  border-radius: 50%;
+  background: var(--c-lime);
+}
+
+.ruler__ticks li.is-off span {
+  opacity: 0.35;
+}
+
+.ruler__thumb {
+  position: absolute;
+  left: 0;
+  bottom: -0.6rem;
+  width: 0;
+  height: 1.7rem;
+  pointer-events: none;
+}
+
+.ruler__thumb::before {
+  content: "";
+  position: absolute;
+  left: -1px;
+  bottom: 0;
+  width: 2px;
+  height: 100%;
+  background: var(--c-lime);
+}
+
+.ruler__thumb::after {
+  content: "";
+  position: absolute;
+  left: -0.42rem;
+  bottom: -0.5rem;
+  border: 0.42rem solid transparent;
+  border-bottom-color: var(--c-lime);
+  border-top: 0;
+}
+
+.ruler__input {
+  position: absolute;
+  inset: -0.6rem -0.8rem;
+  width: calc(100% + 1.6rem);
+  height: calc(100% + 1.2rem);
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+}
+
+.ruler:has(.ruler__input:focus-visible) {
+  outline: 2px solid var(--c-lime);
+  outline-offset: 0.8rem;
+  border-radius: 2px;
+}
+
+.gont__italic {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  font-style: italic;
+  transition: border-color 0.4s var(--ease-focus), background-color 0.4s var(--ease-focus), color 0.4s var(--ease-focus);
+}
+
+.gont__box {
+  width: 0.8rem;
+  height: 0.8rem;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  transition: background-color 0.3s;
+}
+
+.gont__italic[aria-pressed="true"] {
+  border-color: var(--c-lime);
+  color: var(--c-lime);
+}
+
+.gont__italic[aria-pressed="true"] .gont__box {
+  background: var(--c-lime);
+}
+
+@media (hover: hover) {
+  .gont__italic:hover {
+    border-color: var(--fg-2);
+  }
+}
+
+.gont__note {
+  grid-column: 10 / -1;
+  max-width: 30ch;
+}
+
+/* ---------- 07.3 Hierarquia ---------- */
+.hier {
+  row-gap: var(--s-7);
+  margin-top: clamp(6rem, 13vw, 12rem);
+  align-items: start;
+}
+
+.hier__side {
+  grid-column: 1 / span 4;
+  display: grid;
+  gap: var(--s-6);
+  position: sticky;
+  top: 18svh;
+}
+
+.hier__label {
+  color: var(--fg-2);
+}
+
+.hier__notes {
+  display: grid;
+  border-top: 1px solid var(--line);
+}
+
+.hier__notes li {
+  display: grid;
+  grid-template-columns: 2.6rem 1fr;
+  column-gap: 0.4rem;
+  padding: 0.95rem 0;
+  border-bottom: 1px solid var(--line);
+  opacity: 0.38;
+  transition: opacity 0.5s var(--ease-focus);
+}
+
+.hier__notes li.is-on {
+  opacity: 1;
+}
+
+.hier__notes li > .t-num {
+  grid-row: span 2;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--c-lime);
+}
+
+.hier__notes b {
+  font-weight: 700;
+}
+
+.hier__notes li > span:last-child {
+  font-size: var(--fs-small);
+  color: var(--fg-2);
+}
+
+/* A página: papel branco, como uma peça editorial da marca */
+.page {
+  grid-column: 6 / -1;
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: clamp(1rem, 2vw, 1.75rem);
+  aspect-ratio: 4 / 5;
+  max-height: 88svh;
+  padding: clamp(1.5rem, 4vw, 4rem);
+  border-radius: var(--r-l);
+  background: var(--c-white);
+  color: var(--c-black);
+  overflow: hidden;
+}
+
+.page__guides {
+  position: absolute;
+  inset: 0 clamp(1.5rem, 4vw, 4rem);
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.page__guides i {
+  width: 1px;
+  height: 100%;
+  background: rgb(130 21 224 / 0.16);
+  transform-origin: 50% 0;
+}
+
+.page > :not(.page__guides) {
+  position: relative;
+}
+
+.page__tag {
+  position: absolute;
+  right: calc(100% + 0.45rem);
+  top: 0.15em;
+  font-family: var(--ff-display);
+  font-size: 0.8rem;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  color: var(--c-violet);
+}
+
+.page__cap {
+  font-size: var(--fs-micro);
+  font-weight: 700;
+  letter-spacing: var(--tr-micro);
+  text-transform: uppercase;
+  color: var(--c-violet);
+}
+
+.page__h {
+  margin-top: auto;
+  padding-top: clamp(2rem, 8vw, 7rem);
+  font-family: var(--ff-display);
+  font-size: clamp(3rem, 7.4vw, 8rem);
+  font-weight: 400;
+  line-height: 0.86;
+  text-transform: uppercase;
+}
+
+.page__h .is-lime {
+  color: var(--c-violet);
+}
+
+.page__sub {
+  font-size: clamp(1.2rem, 1.9vw, 1.9rem);
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.15;
+  max-width: 22ch;
+}
+
+.page__body {
+  max-width: 40ch;
+  font-size: var(--fs-body);
+  line-height: 1.55;
+  color: rgb(0 0 0 / 0.72);
+}
+
+.page [data-n] {
+  transition: outline-color 0.3s;
+  outline: 1px dashed transparent;
+  outline-offset: 0.35rem;
+}
+
+.page [data-n].is-hot {
+  outline-color: var(--c-violet);
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 900px) {
+  .tipo__index,
+  .tipo__title,
+  .tipo__lead,
+  .gont__ctrl,
+  .gont__note,
+  .hier__side,
+  .page {
+    grid-column: 1 / -1;
+  }
+
+  .hier__side {
+    position: static;
+  }
+
+  .bebas__m1,
+  .bebas__m2,
+  .bebas__m3 {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .bebas__set > span:nth-child(n) {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .page {
+    aspect-ratio: auto;
+    max-height: none;
+    min-height: 34rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .gont__ctrl {
+    grid-template-columns: 1fr auto;
+  }
+
+  .ruler {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .ruler__ticks span {
+    font-size: 0.72rem;
+  }
+
+  .gont__word {
+    font-size: 17vw;
+  }
+
+  /* no celular a margem é estreita: a palavra encolhe um pouco para o ponto não bater na borda */
+  .bebas__word {
+    font-size: 23.5vw;
+  }
+
+  .page__tag {
+    display: none;
+  }
+}

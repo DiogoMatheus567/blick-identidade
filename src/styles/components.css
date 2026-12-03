@@ -1,0 +1,319 @@
+/* ==========================================================================
+   Componentes globais: cabeçalho (chrome), progresso em diafragma,
+   cursor-visor, grão, botões.
+   ========================================================================== */
+
+/* ---------- Chrome: cabeçalho fixo ---------- */
+.chrome {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: var(--z-chrome);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--s-5);
+  padding: clamp(0.9rem, 1.8vw, 1.6rem) var(--margin);
+  color: var(--c-white);
+  mix-blend-mode: difference; /* sobre o Chartreuse vira #7000FF, vizinho do Purple Violet */
+  pointer-events: none;
+}
+
+.chrome > * {
+  pointer-events: auto;
+}
+
+.chrome__brand {
+  display: block;
+  width: clamp(1.6rem, 2.2vw, 2rem);
+  aspect-ratio: 201.68 / 204.39;
+  color: var(--c-white);
+}
+
+.chrome__brand svg {
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+}
+
+.chrome__label {
+  color: rgb(255 255 255 / 0.7);
+  white-space: nowrap;
+}
+
+/* No celular o rótulo sai e o nome da seção fica: é a informação que muda */
+@media (max-width: 480px) {
+  .chrome__label {
+    visibility: hidden;
+    min-width: 0;
+    overflow: hidden;
+  }
+}
+
+.chrome__frame {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.chrome__num {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  width: 1.1em;
+  height: 1em;
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.chrome__num span {
+  position: absolute;
+  inset: 0;
+}
+
+.chrome__total {
+  font-size: 1.35rem;
+  line-height: 1;
+  opacity: 0.45;
+}
+
+.chrome__name {
+  min-width: 9ch;
+}
+
+/* ---------- Progresso: diafragma que fecha com o scroll ---------- */
+.progress {
+  position: fixed;
+  right: var(--margin);
+  bottom: clamp(0.9rem, 1.8vw, 1.6rem);
+  z-index: var(--z-chrome);
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--c-white);
+  mix-blend-mode: difference;
+  pointer-events: none;
+}
+
+.progress__iris {
+  width: 2.6rem;
+  height: 2.6rem;
+}
+
+.progress__pct {
+  font-size: 1.05rem;
+  min-width: 3ch;
+  text-align: right;
+  opacity: 0.8;
+}
+
+/* ---------- Diafragma (componente SVG reutilizável) ---------- */
+.iris {
+  overflow: visible;
+}
+
+.iris__blades {
+  fill: currentColor;
+  fill-rule: evenodd;
+}
+
+.iris__seams {
+  fill: none;
+  stroke: var(--iris-seam, rgb(0 0 0 / 0.55));
+  stroke-width: var(--iris-seam-w, 1);
+  vector-effect: non-scaling-stroke;
+}
+
+.iris__rim {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  opacity: 0.5;
+}
+
+/* ---------- Cursor: colchetes de foco do visor ---------- */
+.cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: var(--z-cursor);
+  width: 34px;
+  height: 34px;
+  pointer-events: none;
+  color: var(--c-white);
+  mix-blend-mode: difference;
+  opacity: 0;
+  transition: opacity 0.3s;
+  will-change: transform, width, height;
+}
+
+html.has-cursor .cursor.is-visible {
+  opacity: 1;
+}
+
+.cursor__corner {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border: 0 solid currentColor;
+  transition: width 0.4s var(--ease-focus), height 0.4s var(--ease-focus);
+}
+
+.cursor__corner:nth-child(1) { left: 0; top: 0; border-left-width: 1.5px; border-top-width: 1.5px; }
+.cursor__corner:nth-child(2) { right: 0; top: 0; border-right-width: 1.5px; border-top-width: 1.5px; }
+.cursor__corner:nth-child(3) { left: 0; bottom: 0; border-left-width: 1.5px; border-bottom-width: 1.5px; }
+.cursor__corner:nth-child(4) { right: 0; bottom: 0; border-right-width: 1.5px; border-bottom-width: 1.5px; }
+
+.cursor.is-locked .cursor__corner {
+  width: 14px;
+  height: 14px;
+}
+
+.cursor__dot {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: var(--z-cursor);
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  border-radius: 50%;
+  background: var(--c-lime);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s, transform 0.3s var(--ease-focus);
+}
+
+html.has-cursor .cursor__dot.is-visible {
+  opacity: 1;
+}
+
+.cursor__label {
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 8px);
+  transform: translateX(-50%);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+
+.cursor.has-label .cursor__label {
+  opacity: 1;
+}
+
+/* ---------- Grão de filme ---------- */
+.grain {
+  position: fixed;
+  inset: -50%;
+  z-index: var(--z-grain);
+  pointer-events: none;
+  opacity: 0.07;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.4 -.2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  animation: grain 0.9s steps(6) infinite;
+}
+
+@keyframes grain {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-6%, 4%); }
+  40% { transform: translate(5%, -7%); }
+  60% { transform: translate(-4%, 9%); }
+  80% { transform: translate(8%, 2%); }
+  100% { transform: translate(0, 0); }
+}
+
+/* ---------- Botão: texto que desliza + preenchimento a 15° ---------- */
+.btn {
+  --btn-bg: transparent;
+  --btn-fg: var(--c-white);
+  --btn-fill: var(--c-lime);
+  --btn-fg-hover: var(--c-black);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1.05rem 1.5rem 1.05rem 1.6rem;
+  border-radius: var(--r-m);
+  border: 1.5px solid currentColor;
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  overflow: hidden;
+  isolation: isolate;
+  transition: color 0.5s var(--ease-focus), border-color 0.5s var(--ease-focus);
+}
+
+.btn--lime {
+  --btn-bg: var(--c-lime);
+  --btn-fg: var(--c-black);
+  --btn-fill: var(--c-white);
+  border-color: var(--c-lime);
+}
+
+.btn__fill {
+  position: absolute;
+  inset: -2px -30%;
+  z-index: -1;
+  background: var(--btn-fill);
+  transform: translateX(-101%) skewX(calc(var(--slant) * -1));
+  transition: transform 0.65s var(--ease-glide);
+}
+
+.btn__label {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  height: 1.4em;
+  line-height: 1.4;
+}
+
+.btn__label > span {
+  display: block;
+  transition: transform 0.55s var(--ease-focus);
+}
+
+.btn__label > span::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+  top: 100%;
+}
+
+.btn__icon {
+  display: inline-block;
+  font-size: 1.1em;
+  line-height: 1;
+  transition: transform 0.55s var(--ease-focus);
+}
+
+@media (hover: hover) {
+  .btn:hover {
+    color: var(--btn-fg-hover);
+    border-color: var(--btn-fill);
+  }
+  .btn:hover .btn__fill {
+    transform: translateX(0) skewX(calc(var(--slant) * -1));
+  }
+  .btn:hover .btn__label > span {
+    transform: translateY(-100%);
+  }
+  .btn:hover .btn__icon {
+    transform: translate(0.2em, -0.2em) rotate(0deg);
+  }
+}
+
+/* Linha fina editorial com rótulos nas pontas */
+.rule {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--s-4);
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--line);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grain { animation: none; }
+}
